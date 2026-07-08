@@ -1,0 +1,374 @@
+{
+  "updatedAt": "2026-08-11 15:55:00",
+  "overview": {
+    "totalHosts": 20,
+    "onlineHosts": 20,
+    "abnormalHosts": 0,
+    "alarmCount": 1,
+    "avgCpu": 43.2,
+    "avgMemory": 50.05,
+    "avgDisk": 49.66,
+    "healthScore": 69.7,
+    "sampleCount": 79200
+  },
+  "trends": {
+    "labels": [
+      "2026-07-06 00:00",
+      "2026-07-06 01:00",
+      "2026-07-06 02:00",
+      "2026-07-06 03:00",
+      "2026-07-06 04:00",
+      "2026-07-06 05:00",
+      "2026-07-06 06:00",
+      "2026-07-06 07:00",
+      "2026-07-06 08:00",
+      "2026-07-06 09:00",
+      "2026-07-06 10:00",
+      "2026-07-06 11:00",
+      "2026-07-06 12:00",
+      "2026-07-06 13:00",
+      "2026-07-06 14:00",
+      "2026-07-06 15:00",
+      "2026-07-06 16:00",
+      "2026-07-06 17:00",
+      "2026-07-06 18:00",
+      "2026-07-06 19:00",
+      "2026-07-06 20:00",
+      "2026-07-06 21:00",
+      "2026-07-06 22:00",
+      "2026-07-06 23:00",
+      "2026-07-07 00:00",
+      "2026-07-07 01:00",
+      "2026-07-07 02:00",
+      "2026-07-07 03:00",
+      "2026-07-07 04:00",
+      "2026-07-07 05:00",
+      "2026-07-07 06:00",
+      "2026-07-07 07:00",
+      "2026-07-07 08:00",
+      "2026-07-07 09:00",
+      "2026-07-07 10:00",
+      "2026-07-07 11:00",
+      "2026-07-07 12:00",
+      "2026-07-07 13:00",
+      "2026-07-07 14:00",
+      "2026-07-07 15:00",
+      "2026-07-07 16:00",
+      "2026-07-07 17:00",
+      "2026-07-07 18:00",
+      "2026-07-07 19:00",
+      "2026-07-07 20:00",
+      "2026-07-07 21:00",
+      "2026-07-07 22:00",
+      "2026-07-07 23:00"
+    ],
+    "cpu": [
+      47.43,
+      33.91,
+      48.47,
+      31.93,
+      43.48,
+      40.35,
+      39.02,
+      46.72,
+      52.9,
+      37.81,
+      45.14,
+      44.15,
+      42.66,
+      42.01,
+      35.23,
+      43.93,
+      55.21,
+      51.67,
+      48.95,
+      39.94,
+      38.19,
+      44.06,
+      52.21,
+      43.67,
+      37.02,
+      44.12,
+      40.79,
+      41.43,
+      39.78,
+      43.42,
+      44.48,
+      40.74,
+      45.3,
+      41.57,
+      36.74,
+      45.8,
+      39.76,
+      46.8,
+      40.77,
+      43.56,
+      55.03,
+      37.07,
+      44.53,
+      45.73,
+      47.95,
+      47.6,
+      46.79,
+      39.57
+    ],
+    "disk": [
+      64.47,
+      35.87,
+      76.92,
+      0,
+      16.56,
+      2.24,
+      71.15,
+      50.69,
+      78.61,
+      35.31,
+      75.79,
+      81.85,
+      47.83,
+      41.56,
+      62.21,
+      74.01,
+      40.31,
+      52.22,
+      39.48,
+      29.19,
+      0,
+      32.45,
+      0,
+      0,
+      77.35,
+      44.37,
+      35.57,
+      93.02,
+      50.77,
+      49.42,
+      0,
+      0,
+      65.69,
+      30.33,
+      76.45,
+      61.78,
+      19.91,
+      0,
+      0,
+      41.4,
+      92.78,
+      66.78,
+      38.76,
+      0,
+      54.34,
+      61.35,
+      38.93,
+      38.7
+    ]
+  },
+  "distribution": {
+    "status": [
+      {
+        "name": "健康",
+        "value": 20
+      },
+      {
+        "name": "关注",
+        "value": 0
+      },
+      {
+        "name": "告警",
+        "value": 0
+      }
+    ],
+    "metricType": [
+      {
+        "name": "disk",
+        "value": 35
+      },
+      {
+        "name": "pref",
+        "value": 20
+      }
+    ],
+    "location": [
+      {
+        "name": "A机房",
+        "value": 7
+      },
+      {
+        "name": "B机房",
+        "value": 4
+      },
+      {
+        "name": "E机房",
+        "value": 4
+      },
+      {
+        "name": "C机房",
+        "value": 3
+      },
+      {
+        "name": "D机房",
+        "value": 2
+      }
+    ],
+    "tag": [
+      {
+        "name": "cpu_percent",
+        "value": 16800
+      },
+      {
+        "name": "mem_metric",
+        "value": 16800
+      },
+      {
+        "name": "load_average",
+        "value": 10080
+      },
+      {
+        "name": "proc_count",
+        "value": 10080
+      },
+      {
+        "name": "net_speed_mb",
+        "value": 6720
+      },
+      {
+        "name": "net_packets",
+        "value": 6720
+      },
+      {
+        "name": "disk_latency_ms",
+        "value": 3453
+      },
+      {
+        "name": "disk_rw_sectors",
+        "value": 3406
+      },
+      {
+        "name": "disk_util_percent",
+        "value": 1720
+      },
+      {
+        "name": "disk_other_metric",
+        "value": 1715
+      },
+      {
+        "name": "disk_rqm_per_sec",
+        "value": 1706
+      }
+    ]
+  },
+  "rankings": {
+    "cpu": [
+      {
+        "name": "server-008.hismartlab.cn",
+        "hostid": "host008",
+        "value": 46.32
+      },
+      {
+        "name": "server-020.hismartlab.cn",
+        "hostid": "host020",
+        "value": 45.35
+      },
+      {
+        "name": "server-018.hismartlab.cn",
+        "hostid": "host018",
+        "value": 44.9
+      },
+      {
+        "name": "server-005.hismartlab.cn",
+        "hostid": "host005",
+        "value": 44.78
+      },
+      {
+        "name": "server-007.hismartlab.cn",
+        "hostid": "host007",
+        "value": 44.32
+      },
+      {
+        "name": "server-017.hismartlab.cn",
+        "hostid": "host017",
+        "value": 44.31
+      },
+      {
+        "name": "server-013.hismartlab.cn",
+        "hostid": "host013",
+        "value": 44.0
+      },
+      {
+        "name": "server-006.hismartlab.cn",
+        "hostid": "host006",
+        "value": 43.97
+      },
+      {
+        "name": "server-002.hismartlab.cn",
+        "hostid": "host002",
+        "value": 43.56
+      },
+      {
+        "name": "server-014.hismartlab.cn",
+        "hostid": "host014",
+        "value": 43.5
+      }
+    ],
+    "disk": [
+      {
+        "name": "server-008.hismartlab.cn",
+        "hostid": "host008",
+        "value": 56.34
+      },
+      {
+        "name": "server-020.hismartlab.cn",
+        "hostid": "host020",
+        "value": 54.64
+      },
+      {
+        "name": "server-003.hismartlab.cn",
+        "hostid": "host003",
+        "value": 54.17
+      },
+      {
+        "name": "server-004.hismartlab.cn",
+        "hostid": "host004",
+        "value": 53.29
+      },
+      {
+        "name": "server-019.hismartlab.cn",
+        "hostid": "host019",
+        "value": 52.88
+      },
+      {
+        "name": "server-013.hismartlab.cn",
+        "hostid": "host013",
+        "value": 51.3
+      },
+      {
+        "name": "server-011.hismartlab.cn",
+        "hostid": "host011",
+        "value": 51.03
+      },
+      {
+        "name": "server-017.hismartlab.cn",
+        "hostid": "host017",
+        "value": 50.64
+      },
+      {
+        "name": "server-018.hismartlab.cn",
+        "hostid": "host018",
+        "value": 50.19
+      },
+      {
+        "name": "server-001.hismartlab.cn",
+        "hostid": "host001",
+        "value": 49.6
+      }
+    ]
+  },
+  "alarms": [
+    {
+      "level": "提示",
+      "host": "ALL",
+      "name": "全局",
+      "message": "当前未发现严重异常，系统运行平稳"
+    }
+  ]
+}
