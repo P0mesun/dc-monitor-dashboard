@@ -5,11 +5,11 @@
     "preview": "vite preview --host 0.0.0.0"
   },
   "dependencies": {
-    "@vitejs/plugin-vue": "latest",
-    "vite": "latest",
-    "vue": "latest",
-    "echarts": "latest",
-    "axios": "latest"
+    "@vitejs/plugin-vue": "5.2.1",
+    "vite": "6.0.7",
+    "vue": "3.5.13",
+    "echarts": "5.6.0",
+    "axios": "1.7.9"
   },
   "devDependencies": {}
 }
